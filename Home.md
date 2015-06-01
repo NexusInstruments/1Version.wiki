@@ -33,15 +33,17 @@ Last, it encourages you users to keep your add-on up-to-date.
 Adding OneVersion support to your add-on is very simple.  Just follow these simple steps:
 
 1. Add code to you add-on which tracks a major, minor, and patch level version numbers.
-```lua
-  local Major, Minor, Patch = 1, 0, 0
-  local YOURADDON_CURRENT_VERSION = "" .. tostring(Major) .. "." .. tostring(Minor) .. "." .. tostring(Patch)
-```
+
+    ```lua
+      local Major, Minor, Patch = 1, 0, 0
+      local YOURADDON_CURRENT_VERSION = "" .. tostring(Major) .. "." .. tostring(Minor) .. "." .. tostring(Patch)
+    ```
 
 2. In the code the loads your add-on, fire a Generic event like so:
-```lua
-  Event_FireGenericEvent("OneVersion_ReportAddonInfo", "YourAddonName", Major, Minor, Patch)
-```
+
+    ```lua
+      Event_FireGenericEvent("OneVersion_ReportAddonInfo", "YourAddonName", Major, Minor, Patch)
+    ```
 
 Typically this event is fired at the end of the _`OnDocLoaded`_  or _`OnInterfaceMenuListHasLoaded`_ events.
 
