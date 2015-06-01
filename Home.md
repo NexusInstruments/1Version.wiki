@@ -36,7 +36,7 @@ Adding OneVersion support to your add-on is very simple.  Just follow these simp
 
     ```lua
       local Major, Minor, Patch = 1, 0, 0
-      local YOURADDON_CURRENT_VERSION = "" .. tostring(Major) .. "." .. tostring(Minor) .. "." .. tostring(Patch)
+      local YOURADDON_CURRENT_VERSION = string.format("%d.%d.%d", Major, Minor, Patch)
     ```
 
 2. In the code the loads your add-on, fire a Generic event like so:
