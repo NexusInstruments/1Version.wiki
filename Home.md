@@ -1,0 +1,46 @@
+# What is OneVersion?
+
+This add-on provides in-game alerts when a group member (who is also running OneVersion) has a newer version of a supported add-on than you. An on-screen alert appears which indicates that one of your add-on is out-of-date. 
+
+## Why would I use this when I have the Curse Client?
+Three main reasons:
+
+First, many players don't leave the Curse Client open or regularly check for updates, by running this add-on you are helping those users keep their add-ons up to date.  This is especially true because many players don't like to leave the Curse Client running.  
+
+Second, it only works when more than one person in a group is using it.  You are gaining as much benefit from this add-on as other members of your group.
+
+Third, it provides a clean way for players to keep track of their supported add-on versions. With this you can quickly check which version of a supported add-on you are running. 
+
+## What Add-Ons are supported?
+So far, not many. However, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion, since adding support of OneVersion is fairly easy. Here is the list: 
+
+Magic Markers
+FSLootTracker
+ForgeUI (pending author)
+Rune Master (pending author)
+Builder (pending author)
+
+## For Add-on Authors
+You might be asking yourself, "Why add support for OneVersion?" Here are a few reasons:
+
+First, adding support is simple and straight-forward.
+
+Second, it removes you, the add-on author, from needing to add and maintain this sort of functionality in your add-on. 
+
+Last, it encourages you users to keep your add-on up-to-date. 
+
+## Adding Support to your Add-on
+Adding OneVersion support to your add-on is very simple.  Just follow these simple steps:
+
+1. Add code to you add-on which tracks a major, minor, and patch level version numbers.
+
+`local Major, Minor, Patch = 1, 0, 0`
+`local YOURADDON_CURRENT_VERSION = "" .. tostring(Major) .. "." .. tostring(Minor) .. "." .. tostring(Patch)`
+
+2. In the code the loads your add-on, fire a Generic event like so:
+
+`Event_FireGenericEvent("OneVersion_ReportAddonInfo", "YourAddonName", Major, Minor, Patch)`
+
+Typically this event is fired at the end of the _OnDocLoaded_  or _OnInterfaceMenuListHasLoaded_ events.
+
+That's it! Your add-on now supports OneVersion.  If you do decide to add support for OneVersion, please send me a PM so I can add you to the growing list of supported add-ons.  A link back to OneVersion from your own add-on would be appreciated too!
