@@ -43,6 +43,6 @@ Adding OneVersion support to your add-on is very simple.  Just follow these simp
   Event_FireGenericEvent("OneVersion_ReportAddonInfo", "YourAddonName", Major, Minor, Patch)
 ```
 
-Typically this event is fired at the end of the _OnDocLoaded_  or _OnInterfaceMenuListHasLoaded_ events.
+Typically this event is fired at the end of the _`OnDocLoaded`_  or _`OnInterfaceMenuListHasLoaded`_ events.
 
 That's it! Your add-on now supports OneVersion.  If you do decide to add support for OneVersion, please send me a PM so I can add you to the growing list of supported add-ons.  A link back to OneVersion from your own add-on would be appreciated too!
