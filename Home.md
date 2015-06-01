@@ -14,11 +14,11 @@ Third, it provides a clean way for players to keep track of their supported add-
 ## What Add-Ons are supported?
 So far, not many. However, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion, since adding support of OneVersion is fairly easy. Here is the list: 
 
-Magic Markers
-FSLootTracker
-ForgeUI (pending author)
-Rune Master (pending author)
-Builder (pending author)
+* [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
+* [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
+* ForgeUI (pending author)
+* Rune Master (pending author)
+* Builder (pending author)
 
 ## For Add-on Authors
 You might be asking yourself, "Why add support for OneVersion?" Here are a few reasons:
