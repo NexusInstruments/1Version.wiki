@@ -56,9 +56,9 @@ end
 
 
 -----------------------------------------------------------------------------------------------
--- OneVersion Init
+-- SampleAddon Init
 -----------------------------------------------------------------------------------------------
-function OneVersion:Init()
+function SampleAddon:Init()
   local bHasConfigureFunction = true
   local strConfigureButtonText = AddonName 
   local tDependencies = {
@@ -67,7 +67,7 @@ function OneVersion:Init()
   Apollo.RegisterAddon(self, bHasConfigureFunction, strConfigureButtonText, tDependencies)
 
   self.settings = shallowcopy(tDefaultSettings)
-  -- Volatile values are stored here. These are impermenant and not saved between sessions
+  -- Volatile values are stored here. These are impermanent and not saved between sessions
   self.state = shallowcopy(tDefaultState)
 end
 
