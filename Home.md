@@ -16,7 +16,7 @@ So far, not many. However, you can contact your favorite add-on author(s) throug
 
 * [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
 * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
-* [ForgeUI](http://www.curse.com/ws-addons/wildstar/227047-forgeui) _(pending author update)_
+* [ForgeUI](http://www.curse.com/ws-addons/wildstar/227047-forgeui) 
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
 * [Builder](http://www.curse.com/ws-addons/wildstar/229183-builder) _(pending author update)_
 
