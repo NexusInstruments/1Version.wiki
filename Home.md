@@ -30,7 +30,7 @@ Second, it removes you, the add-on author, from needing to add and maintain this
 Last, it encourages you users to keep your add-on up-to-date. 
 
 ## Adding Support to your Add-on
-Adding OneVersion support to your add-on is very simple.  Just follow these simple steps:
+Adding OneVersion support to your [[add-on|Sample Add-on]] is very simple.  Just follow these simple steps:
 
 1. Add code to you add-on which tracks a major, minor, and patch level version numbers.
 
