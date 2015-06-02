@@ -13,7 +13,7 @@ Patch     | Yes      | Number  | The patch version number of your add-on.
 Suffix    | No       | Number  | An enumerated value which corresponds to the [[Suffixes|OneVersion_ReportAddonInfo-event#suffix-list]]. Default value is 0
 IsLibrary | No       | Boolean | Is this a library? (true/false)) Default value is false.
 
-Completed Version numbers are constructed from the individual parts in the form: **Major.Minor.Patch(Suffix)** So, if you provide the values Major=1 Minor=2 Patch=3, Suffix=4; then the resulting version will be "1.2.3d"
+Completed Version numbers are constructed from the individual parts in the form: **Major.Minor.Patch(Suffix)** So, if you provide the values Major=1, Minor=2, Patch=3, Suffix=4; then the resulting version will be "1.2.3d"
 
 ## Using Version Suffixes
 If your add-on uses a suffix designation, then this can also be passed to OneVersion by providing a `Suffix` value from the list below. Suffixes still treated as numeric values that have a replacement string to maintain version comparison. 
