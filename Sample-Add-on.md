@@ -1,0 +1,133 @@
+This uses the [SimpleUtils](https://github.com/chronosis/SimpleUtils) library.
+
+```lua
+------------------------------------------------------------------------------------------------
+-- SampleAddon.lua
+------------------------------------------------------------------------------------------------
+require "Window"
+
+-----------------------------------------------------------------------------------------------
+-- SampleAddon Definition
+-----------------------------------------------------------------------------------------------
+local SampleAddon= {}
+local Utils = Apollo.GetPackage("SimpleUtils-1.0").tPackage
+
+-----------------------------------------------------------------------------------------------
+-- SampleAddon constants
+-----------------------------------------------------------------------------------------------
+local Major, Minor, Patch, Suffix = 1, 1, 0, 0
+local SAMPLEADDON_CURRENT_VERSION = string.format("%d.%d.%d%s", Major, Minor, Patch)
+
+local tDefaultSettings = {
+  version = SAMPLEADDON_CURRENT_VERSION,
+  user = {
+    debug = false
+  },
+  positions = {
+    main = nil
+  },
+  options = {
+  }
+}
+
+local tDefaultState = {
+  isOpen = false,
+  windows = {           -- These store windows for lists
+    main = nil
+  }
+}
+
+-----------------------------------------------------------------------------------------------
+-- SampleAddon Constructor
+-----------------------------------------------------------------------------------------------
+function SampleAddon:new(o)
+  o = o or {}
+  setmetatable(o, self)
+  self.__index = self
+
+  -- Saved and Restored values are stored here.
+  o.settings = shallowcopy(tDefaultSettings)
+  -- Volatile values are stored here. These are impermanent and not saved between sessions
+  o.state = shallowcopy(tDefaultState)
+
+  return o
+end
+
+
+-----------------------------------------------------------------------------------------------
+-- OneVersion Init
+-----------------------------------------------------------------------------------------------
+function OneVersion:Init()
+  local bHasConfigureFunction = true
+  local strConfigureButtonText = "SampleAddon"
+  local tDependencies = {
+    -- "UnitOrPackageName",
+  }
+  Apollo.RegisterAddon(self, bHasConfigureFunction, strConfigureButtonText, tDependencies)
+
+  self.settings = shallowcopy(tDefaultSettings)
+  -- Volatile values are stored here. These are impermenant and not saved between sessions
+  self.state = shallowcopy(tDefaultState)
+end
+
+-----------------------------------------------------------------------------------------------
+-- SampleAddon OnLoad
+-----------------------------------------------------------------------------------------------
+function SampleAddon:OnLoad()
+  self.xmlDoc = XmlDoc.CreateFromFile("SampleAddon.xml")
+  self.xmlDoc:RegisterCallback("OnDocLoaded", self)
+
+  Apollo.RegisterEventHandler("Generic_SampleAddon", "OnToggleSampleAddon", self)
+  Apollo.RegisterEventHandler("InterfaceMenuListHasLoaded", "OnInterfaceMenuListHasLoaded", self)
+
+  Apollo.RegisterSlashCommand("sample", "OnSlashCommand", self)
+end
+
+-----------------------------------------------------------------------------------------------
+-- SampleAddon OnDocLoaded
+-----------------------------------------------------------------------------------------------
+function SampleAddon:OnDocLoaded()
+  if self.xmlDoc == nil then
+    return
+  end
+
+  self.state.windows.main = Apollo.LoadForm(self.xmlDoc, "MainWindow", nil, self)
+  self.state.windows.main:Show(false)
+
+  -- Restore positions and junk
+  self:RefreshUI()
+end
+
+-----------------------------------------------------------------------------------------------
+-- SampleAddon OnInterfaceMenuListHasLoaded
+-----------------------------------------------------------------------------------------------
+function SampleAddon:OnInterfaceMenuListHasLoaded()
+  Event_FireGenericEvent("InterfaceMenuList_NewAddOn", "SampleAddon", {"Generic_ToggleAddon", "", nil})
+
+  -- Report Addon to OneVersion
+  Event_FireGenericEvent("OneVersion_ReportAddonInfo", "SampleAddon", Major, Minor, Patch, Suffix, false)
+end
+
+-----------------------------------------------------------------------------------------------
+-- SampleAddon OnSlashCommand
+-----------------------------------------------------------------------------------------------
+-- Handle slash commands
+function SampleAddon:OnSlashCommand(cmd, params)
+  args = params:lower():split("[ ]+")
+
+  if args[1] == "debug" then
+    self:ToggleDebug()
+  elseif args[1] == "show" then
+    self:OnToggleSampleAddon()
+  elseif args[1] == "defaults" then
+    self:LoadDefaults()
+  else
+    Utils:cprint("SampleAddon v" .. self.settings.version)
+    Utils:cprint("Usage:  /sample <command>")
+    Utils:cprint("====================================")
+    Utils:cprint("   show           Open Rules Window")
+    Utils:cprint("   debug          Toggle Debug")
+    Utils:cprint("   defaults       Loads defaults")
+  end
+end
+```
