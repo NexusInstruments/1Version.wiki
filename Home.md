@@ -16,9 +16,9 @@ So far, not many. However, you can contact your favorite add-on author(s) throug
 
 * [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
 * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
-* ForgeUI (pending author)
-* Rune Master (pending author)
-* Builder (pending author)
+* [ForgeUI](http://www.curse.com/ws-addons/wildstar/227047-forgeui) _(pending author update)_
+* [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
+* [Builder](http://www.curse.com/ws-addons/wildstar/229183-builder) _(pending author update)_
 
 ## For Add-on Authors
 You might be asking yourself, "Why add support for OneVersion?" Here are a few reasons:
@@ -35,7 +35,7 @@ Adding OneVersion support to your add-on is very simple.  Just follow these simp
 1. Add code to you add-on which tracks a major, minor, and patch level version numbers.
 
     ```lua
-      local Major, Minor, Patch = 1, 0, 0
+      local Major, Minor, Patch, Suffix = 1, 0, 0, 0
       local YOURADDON_CURRENT_VERSION = string.format("%d.%d.%d", Major, Minor, Patch)
     ```
 
@@ -46,5 +46,7 @@ Adding OneVersion support to your add-on is very simple.  Just follow these simp
     ```
 
 Typically this event is fired at the end of the _`OnDocLoaded`_  or _`OnInterfaceMenuListHasLoaded`_ events.
+
+OneVersion also supports reporting with version suffixes (i.e. 1.0.0a) and libraries.  Check out [[Using Version Suffixes]] for more information reporting version suffixes and [[Reporting Library Versions]] for advanced information.
 
 That's it! Your add-on now supports OneVersion.  If you do decide to add support for OneVersion, please send me a PM so I can add you to the growing list of supported add-ons.  A link back to OneVersion from your own add-on would be appreciated too!
