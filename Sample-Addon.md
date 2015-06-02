@@ -208,6 +208,17 @@ function SampleAddon:CloseMain()
   self.state.windows.main:Close()
 end
 
+function SampleAddon:OnSampleAddonClose( wndHandler, wndControl, eMouseButton )
+  self.state.isOpen = false
+  self:SaveLocation()
+  self:CloseMain()
+end
+
+function SampleAddon:OnSampleAddonClosed( wndHandler, wndControl )
+  self:SaveLocation()
+  self.state.isOpen = false
+end
+
 ---------------------------------------------------------------------------------------------------
 -- SampleAddon RefreshUI
 ---------------------------------------------------------------------------------------------------
@@ -243,7 +254,7 @@ SampleAddonInst:Init()
         <Control Class="Button" Base="CRB_TutorialSprites:btnTut_OpenPrompt" Font="CRB_InterfaceMedium" ButtonType="PushButton" RadioGroup="" LAnchorPoint="1" LAnchorOffset="-133" TAnchorPoint="1" TAnchorOffset="-54" RAnchorPoint="1" RAnchorOffset="-13" BAnchorPoint="1" BAnchorOffset="-13" DT_VCENTER="1" DT_CENTER="1" Name="OkButton" BGColor="ffffffff" TextColor="ffffffff" NewControlDepth="2" WindowSoundTemplate="TogglePhys02" TextId="CRB_OK" Text="" TooltipColor="" NormalTextColor="ffffffff" PressedTextColor="ffffffff" FlybyTextColor="ffffffff" PressedFlybyTextColor="ffffffff" DisabledTextColor="ffffffff">
             <Event Name="ButtonSignal" Function="OnSampleAddonClose"/>
         </Control>
-        <Event Name="WindowClosed" Function="OnSampleAddonClose"/>
+        <Event Name="WindowClosed" Function="OnSampleAddonClosed"/>
     </Form>
 </Forms>
 ```
