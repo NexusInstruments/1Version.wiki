@@ -12,7 +12,7 @@ Second, it only works when more than one person in a group is using it.  You are
 Third, it provides a clean way for players to keep track of their supported add-on versions. With this you can quickly check which version of a supported add-on you are running. 
 
 ## What Add-Ons are supported?
-So far, not many. However, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion, since adding support of OneVersion is fairly easy. Here is the list: 
+This list is continuously in flux, please [reach out to me through Curse](http://www.curse.com/private-messages/send?recipient=chronosis) if your add-on is missing from this list.
 
 * [ForgeUI](http://www.curse.com/ws-addons/wildstar/227047-forgeui) 
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
@@ -20,6 +20,8 @@ So far, not many. However, you can contact your favorite add-on author(s) throug
 * [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
 * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
 * [GuildAutoGreeter](http://www.curse.com/ws-addons/wildstar/223419-guildautogreeter)
+
+If you find your favorite add-on isn't support, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion. Make sure to let'em know that adding support for OneVersion is easy!
 
 ## For Add-on Authors
 You might be asking yourself, "Why add support for OneVersion?" Here are a few reasons:
