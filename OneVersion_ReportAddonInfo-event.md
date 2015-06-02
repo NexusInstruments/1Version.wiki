@@ -22,7 +22,7 @@ Value | Suffix | Enum
 ------| ------ | ----
 -2    | α      | `OneVersion.CodeEnumAddonSuffixLevel.Alpha`
 -1    | β      | `OneVersion.CodeEnumAddonSuffixLevel.Beta`
-0     | (None) | `OneVersion.CodeEnumAddonSuffixLevel.None`
+0     |        | `OneVersion.CodeEnumAddonSuffixLevel.None`
 1     | a      | `OneVersion.CodeEnumAddonSuffixLevel.LetterA`
 2     | b      | `OneVersion.CodeEnumAddonSuffixLevel.LetterB`
 3     | c      | `OneVersion.CodeEnumAddonSuffixLevel.LetterC`
