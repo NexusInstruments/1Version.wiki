@@ -13,9 +13,20 @@ Patch     | Yes      | Number  | The patch version number of your add-on.
 Suffix    | No       | Number  | An enumerated value which corresponds to the [[Suffixes|OneVersion_ReportAddonInfo-event#suffix-list]]. Default value is 0
 IsLibrary | No       | Boolean | Is this a library? (true/false)) Default value is false.
 
+Completed Version numbers are constructed from the individual parts in the form: **Major.Minor.Patch(Suffix)** So, if you provide the values Major=1 Minor=2 Patch=3, Suffix=4; then the resulting version will be "1.2.3d"
+
 ## Using Version Suffixes
+If your add-on uses a suffix designation, then this can also be passed to OneVersion by providing a `Suffix` value from the list below. Suffixes still treated as numeric values that have a replacement string to maintain version comparison. 
+
+When invoking the Generic event, you should instead invoke it as so:
+```lua
+   Event_FireGenericEvent("OneVersion_ReportAddonInfo", "YourAddon", 1, 1, 1, 1)
+```
+
+If no suffix value is passed, then the value of 0 is assumed.
 
 ## Reporting Library Versions
+OneVersion also supports the ability to track library version as well. This is done by passing the `IsLibrary` parameter as true.  Since libraries don't generally have an `OnDocLoaded` or `OnInterfaceMenuListHasLoaded` event the event can be invoked during the `OnLoad` event for both [embedded|Embedded Library Example] and [loaded|Loaded Library Example] libraries. 
 
 ## Suffix List
 Value | Suffix | Enum
