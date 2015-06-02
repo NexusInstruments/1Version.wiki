@@ -107,9 +107,14 @@ function LoadedLibrary:OnLoad()
   Event_FireGenericEvent("OneVersion_ReportAddonInfo", "LoadedLibrary", Major, Minor, Patch, 0, true)
 end
 
+function LoadedLibrary:LibraryFunction() 
+end
+
 Apollo.RegisterPackage(LoadedLibrary, PkgMajor, PkgMinor, {})
 ```
 
-**LoadedLibrary.lua**
+## Other File
 ```lua
+local Library = Apollo.GetPackage("LoadedLibrary-1.0").tPackage
+Library:LibraryFunction()
 ```
