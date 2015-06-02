@@ -16,6 +16,7 @@ local Utils = Apollo.GetPackage("SimpleUtils-1.0").tPackage
 -- SampleAddon constants
 -----------------------------------------------------------------------------------------------
 local Major, Minor, Patch, Suffix = 1, 1, 0, 0
+local AddonName = "SampleAddon"
 local SAMPLEADDON_CURRENT_VERSION = string.format("%d.%d.%d%s", Major, Minor, Patch)
 
 local tDefaultSettings = {
@@ -59,7 +60,7 @@ end
 -----------------------------------------------------------------------------------------------
 function OneVersion:Init()
   local bHasConfigureFunction = true
-  local strConfigureButtonText = "SampleAddon"
+  local strConfigureButtonText = AddonName 
   local tDependencies = {
     -- "UnitOrPackageName",
   }
@@ -102,10 +103,10 @@ end
 -- SampleAddon OnInterfaceMenuListHasLoaded
 -----------------------------------------------------------------------------------------------
 function SampleAddon:OnInterfaceMenuListHasLoaded()
-  Event_FireGenericEvent("InterfaceMenuList_NewAddOn", "SampleAddon", {"Generic_ToggleAddon", "", nil})
+  Event_FireGenericEvent("InterfaceMenuList_NewAddOn", AddonName, {"Generic_ToggleAddon", "", nil})
 
   -- Report Addon to OneVersion
-  Event_FireGenericEvent("OneVersion_ReportAddonInfo", "SampleAddon", Major, Minor, Patch, Suffix, false)
+  Event_FireGenericEvent("OneVersion_ReportAddonInfo", AddonName, Major, Minor, Patch, Suffix, false)
 end
 
 -----------------------------------------------------------------------------------------------
@@ -130,4 +131,45 @@ function SampleAddon:OnSlashCommand(cmd, params)
     Utils:cprint("   defaults       Loads defaults")
   end
 end
+
+
+-----------------------------------------------------------------------------------------------
+-- Save/Restore functionality
+-----------------------------------------------------------------------------------------------
+function SampleAddon:OnSave(eType)
+  if eType ~= GameLib.CodeEnumAddonSaveLevel.Character then return end
+
+  return deepcopy(self.settings)
+end
+
+function SampleAddon:OnRestore(eType, tSavedData)
+  if eType ~= GameLib.CodeEnumAddonSaveLevel.Character then return end
+
+  if tSavedData and tSavedData.user then
+    -- Copy the settings wholesale
+    self.settings = deepcopy(tSavedData)
+
+    -- Fill in any missing values from the default options
+    -- This Protects us from configuration additions in the future versions
+    for key, value in pairs(tDefaultSettings) do
+      if self.settings[key] == nil then
+        self.settings[key] = deepcopy(tDefaultSettings[key])
+      end
+    end
+
+    -- This section is for converting between versions that saved data differently
+
+    -- Now that we've turned the save data into the most recent version, set it
+    self.settings.version = SAMPLEADDON_CURRENT_VERSION
+
+  else
+    self.tConfig = deepcopy(tDefaultOptions)
+  end
+end
+
+-----------------------------------------------------------------------------------------------
+-- SampleAddonInstance
+-----------------------------------------------------------------------------------------------
+local SampleAddonInst = SampleAddon:new()
+SampleAddonInst:Init()
 ```
