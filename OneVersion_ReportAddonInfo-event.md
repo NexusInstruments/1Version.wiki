@@ -26,7 +26,7 @@ When invoking the Generic event, you should instead invoke it as so:
 If no suffix value is passed, then the value of 0 is assumed.
 
 ## Reporting Library Versions
-OneVersion also supports the ability to track library version as well. This is done by passing the `IsLibrary` parameter as true.  Since libraries don't generally have an `OnDocLoaded` or `OnInterfaceMenuListHasLoaded` event the event can be invoked during the `OnLoad` event for both [[embedded|Library-Examples#sample-embedded-library-example]] and [[loaded|Loaded Library Example]] libraries. 
+OneVersion also supports the ability to track library version as well. This is done by passing the `IsLibrary` parameter as true.  Since libraries don't generally have an `OnDocLoaded` or `OnInterfaceMenuListHasLoaded` event the event can be invoked during the `OnLoad` event for both [[embedded|Library-Examples#sample-embedded-library-example]] and [[loaded|Library-Examples#sample-loaded-library-example]] libraries. 
 
 This should be invoked as so:
 
