@@ -15,6 +15,8 @@ IsLibrary | No       | Boolean | Is this a library? (true/false) Default value i
 
 Completed Version numbers are constructed from the individual parts in the form: **Major.Minor.Patch(Suffix)** So, if you provide the values Major=1, Minor=2, Patch=3, Suffix=4; then the resulting version will be "1.2.3d"
 
+A [[Sample Addon]] is available to see how this is done.
+
 ## Using Version Suffixes
 If your add-on uses a suffix designation, then this can also be passed to OneVersion by providing a `Suffix` value from the list below. Suffixes still treated as numeric values that have a replacement string to maintain version comparison. 
 
