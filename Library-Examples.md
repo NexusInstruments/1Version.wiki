@@ -9,7 +9,7 @@ local PackageName, Major, Minor, Patch = "EmbededLibrary", 1, 0, 0
 local PkgMajor, PkgMinor = sting.format("%s-%d.%d", PackageName, Major, Minor), Patch
 local Pkg = Apollo.GetPackage(PkgMajor)
 if Pkg and (Pkg.nVersion or 0) >= PkgMinor then
-	return -- no upgrade needed
+  return -- no upgrade needed
 end
 
 -- Set a reference to the actual package or create an empty table
@@ -19,7 +19,7 @@ EmbededLibrary.embeded = EmbededLibrary.embeded or {}
 
 -- upgrading of embeded is done at the bottom of the file
 local mixins = {
-	"EmbeddedLibraryFunction"
+  "EmbeddedLibraryFunction"
 }   
 
 function EmbeddedLibrary:EmbeddedLibraryFunction()
@@ -30,30 +30,30 @@ end
 -- EmbeddedLibrary Constructor
 -----------------------------------------------------------------------------------------------
 function EmbeddedLibrary:new(args)
-   local new = { }
+  local new = { }
 
-   if args then
-      for key, val in pairs(args) do
-         new[key] = val
-      end
-   end
+  if args then
+    for key, val in pairs(args) do
+      new[key] = val
+    end
+  end
 
-   return setmetatable(new, EmbeddedLibrary)
+  return setmetatable(new, EmbeddedLibrary)
 end
 
 -----------------------------------------------------------------------------------------------
 -- EmbeddedLibrary Library / Apollo Routines
 -----------------------------------------------------------------------------------------------
 function EmbeddedLibrary:Embed( target )
-	for k, v in pairs( mixins ) do
-		target[v] = self[v]
-	end
-	self.embeded[target] = true
-	return target
+  for k, v in pairs( mixins ) do
+    target[v] = self[v]
+  end
+  self.embeded[target] = true
+  return target
 end
 
 function EmbeddedLibrary:OnLoad() 
-	Event_FireGenericEvent("OneVersion_ReportAddonInfo", "EmbeddedLibrary", Major, Minor, Patch, 0, true)
+  Event_FireGenericEvent("OneVersion_ReportAddonInfo", "EmbeddedLibrary", Major, Minor, Patch, 0, true)
 end
 
 -- No dependencies
@@ -66,7 +66,7 @@ end
 
 --- Upgrade our old embeded
 for target, v in pairs( EmbeddedLibrary.embeded ) do
-	EmbeddedLibrary:Embed( target )
+  EmbeddedLibrary:Embed( target )
 end
 
 Apollo.RegisterPackage(EmbeddedLibrary, PkgMajor, PkgMinor, {})
@@ -89,19 +89,22 @@ local PackageName, Major, Minor, Patch = "LoadedLibrary", 1, 0, 0
 local PkgMajor, PkgMinor = sting.format("%s-%d.%d", PackageName, Major, Minor), Patch
 local Pkg = Apollo.GetPackage(PkgMajor)
 if Pkg and (Pkg.nVersion or 0) >= PkgMinor then
-	return -- no upgrade needed
+  return -- no upgrade needed
 end
 
-function LoadedLibrary(args)
-   local new = { }
+function LoadedLibrary:new(args)
+  local new = { }
 
-   if args then
-      for key, val in pairs(args) do
-         new[key] = val
-      end
-   end
+  if args then
+    for key, val in pairs(args) do
+      new[key] = val
+    end
+  end
+  return setmetatable(new, LoadedLibrary)
+end
 
-   return setmetatable(new, LoadedLibrary)
+function LoadedLibrary:OnLoad() 
+  Event_FireGenericEvent("OneVersion_ReportAddonInfo", "LoadedLibrary", Major, Minor, Patch, 0, true)
 end
 
 Apollo.RegisterPackage(LoadedLibrary, PkgMajor, PkgMinor, {})
