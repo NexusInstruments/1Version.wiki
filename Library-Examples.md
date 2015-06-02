@@ -71,6 +71,15 @@ end
 
 Apollo.RegisterPackage(EmbeddedLibrary, PkgMajor, PkgMinor, {})
 ```
+## Other File
+
+``` lua
+function SomeAddon:OnLoad()
+  -- Library Embeds
+  Apollo.GetPackage("EmbededLibrary-1.0").tPackage:Embed(self)
+  self:EmbeddedLibraryFunction()
+end
+```
 
 # Sample Loaded Library Example
 
@@ -97,16 +106,7 @@ end
 
 Apollo.RegisterPackage(Chronology, C_MAJOR, C_MINOR, {})
 ```
-## Other File
 
-``` lua
-function SomeAddon:OnLoad()
-  -- Library Embeds
-  Apollo.GetPackage("EmbededLibrary-1.0").tPackage:Embed(self)
-	
-	self:EmbeddedLibraryFunction()
-end
-```
 
 ```lua
 local LibraryName, Major, Minor = "EmbeddedLibrary", 1, 0
