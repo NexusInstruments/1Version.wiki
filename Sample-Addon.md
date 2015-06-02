@@ -26,8 +26,6 @@ local tDefaultSettings = {
   },
   positions = {
     main = nil
-  },
-  options = {
   }
 }
 
@@ -132,7 +130,6 @@ function SampleAddon:OnSlashCommand(cmd, params)
   end
 end
 
-
 -----------------------------------------------------------------------------------------------
 -- Save/Restore functionality
 -----------------------------------------------------------------------------------------------
@@ -167,6 +164,62 @@ function SampleAddon:OnRestore(eType, tSavedData)
   end
 end
 
+-----------------------------------------------------------------------------------------------
+-- Utility functionality
+-----------------------------------------------------------------------------------------------
+function SampleAddon:ToggleDebug()
+  if self.settings.user.debug then
+    self:PrintDB("Debug turned off")
+    self.settings.user.debug = false
+  else
+    self.settings.user.debug = true
+    self:PrintDB("Debug turned on")
+  end
+end
+
+function SampleAddon:PrintDB(str)
+  if self.settings.user.debug then
+    Utils:debug(string.format("[%s]: %s", AddonName, str))
+  end
+end
+
+---------------------------------------------------------------------------------------------------
+-- SampleAddon General UI Functions
+---------------------------------------------------------------------------------------------------
+function OneVersion:OnToggleOneVersion()
+  if self.state.isOpen == true then
+    self.state.isOpen = false
+    self:SaveLocation()
+    self:CloseMain()
+  else
+    self.state.isOpen = true
+    self.state.windows.main:Invoke() -- show the window
+  end
+end
+
+function SampleAddon:SaveLocation()
+  self.settings.positions.main = self.state.windows.main:GetLocation():ToTable()
+end
+
+function SampleAddon:CloseMain()
+  self.state.windows.main:Close()
+end
+
+---------------------------------------------------------------------------------------------------
+-- SampleAddon RefreshUI
+---------------------------------------------------------------------------------------------------
+function SampleAddon:RefreshUI()
+  -- Location Restore
+  if self.settings.positions.main ~= nil and self.settings.positions.main ~= {} then
+    locSavedLoc = WindowLocation.new(self.settings.positions.main)
+    self.state.windows.main:MoveToLocation(locSavedLoc)
+  end
+end
+
+function SampleAddon:LoadDefaults()
+  -- Load Defaults here
+  self:RefreshUI()
+end
 -----------------------------------------------------------------------------------------------
 -- SampleAddonInstance
 -----------------------------------------------------------------------------------------------
