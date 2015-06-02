@@ -13,3 +13,4 @@ Patch     | Yes      | Number  | The patch version number of your add-on.
 Suffix    | No       | Number  | An enumerated value which corresponds to the [[Suffixes|Suffix List]]. Default value is 0
 IsLibrary | No       | Boolean | Is this a library? (true/false)) Default value is false.
 
+# Using Version Suffixes
