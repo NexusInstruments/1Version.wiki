@@ -189,7 +189,7 @@ end
 ---------------------------------------------------------------------------------------------------
 -- SampleAddon General UI Functions
 ---------------------------------------------------------------------------------------------------
-function OneVersion:OnToggleOneVersion()
+function SampleAddon:OnToggleSampleAddon()
   if self.state.isOpen == true then
     self.state.isOpen = false
     self:SaveLocation()
