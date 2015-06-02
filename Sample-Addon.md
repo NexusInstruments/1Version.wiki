@@ -1,3 +1,5 @@
+This is a fully functioning sample add-on which can be used as a base for other add-ons. Search for "OneVersion_ReportAddonInfo" to see how to invoke the event for OneVersion.
+
 This uses the [SimpleUtils](https://github.com/chronosis/SimpleUtils) library.
 
 ```lua
