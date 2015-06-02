@@ -1,0 +1,1 @@
+This event is how [[home|OneVersion]] gets your add-on's information about version and type.
