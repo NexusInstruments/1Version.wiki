@@ -2,6 +2,16 @@ This is a fully functioning sample add-on which can be used as a base for other 
 
 This uses the [SimpleUtils](https://github.com/chronosis/SimpleUtils) library.
 
+## toc.xml
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<Addon Author="Chronosis" APIVersion="10" Name="SampleAddon" Description="A sample addon">
+  <Script Name="libs\SimpleUtils-1.0.lua"/>
+  <Script Name="SampleAddon.lua"/>
+  <Form Name="SampleAddon.xml"/>
+</Addon>
+```
+
 ## SampleAddon.xml
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
