@@ -1,7 +1,8 @@
-This is a fully functioning sample add-on which can be used as a base for other add-ons. Search for "OneVersion_ReportAddonInfo" to see how to invoke the event for OneVersion.
+This is a fully functioning sample add-on which can be used as a base for other add-ons. Search for _"OneVersion_ReportAddonInfo"_ to see how to invoke the event for OneVersion.
 
 This uses the [SimpleUtils](https://github.com/chronosis/SimpleUtils) library.
 
+## SampleAddon.lua
 ```lua
 ------------------------------------------------------------------------------------------------
 -- SampleAddon.lua
@@ -227,4 +228,8 @@ end
 -----------------------------------------------------------------------------------------------
 local SampleAddonInst = SampleAddon:new()
 SampleAddonInst:Init()
+```
+
+## SampleAddon.xml
+```xml
 ```
