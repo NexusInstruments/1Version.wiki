@@ -104,32 +104,6 @@ function LoadedLibrary(args)
    return setmetatable(new, LoadedLibrary)
 end
 
-Apollo.RegisterPackage(Chronology, C_MAJOR, C_MINOR, {})
-```
-
-
-```lua
-local LibraryName, Major, Minor = "EmbeddedLibrary", 1, 0
-local Pkg = Apollo.GetPackage(LibraryName)
-if Pkg and (Pkg.nVersion or 0) >= Major then
-  return -- no upgrade needed
-end
-
--- Set a reference to the actual package or create an empty table
-local EmbeddedLibrary = Pkg and Pkg.tPackage or {}
-
-function Chronology:new(args)
-   local new = { }
-
-   if args then
-      for key, val in pairs(args) do
-         new[key] = val
-      end
-   end
-
-   return setmetatable(new, LoadedLibrary)
-end
-
 Apollo.RegisterPackage(LoadedLibrary, PkgMajor, PkgMinor, {})
 ```
 
