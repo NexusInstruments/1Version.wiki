@@ -18,6 +18,7 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
 * [Builder](http://www.curse.com/ws-addons/wildstar/229183-builder)
 * [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore) _(pending author update)_
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
+* [OptiPlates](http://www.curse.com/ws-addons/wildstar/222318-optiplates)  _(pending author update)_
 * Kurona's Addons _(pending author update)_
   * [KuronaBags](http://www.curse.com/ws-addons/wildstar/226216-kuronabags)
   * [KuronaFrames](http://www.curse.com/ws-addons/wildstar/224327-kuronaframes)
