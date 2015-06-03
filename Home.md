@@ -15,8 +15,9 @@ Third, it provides a clean way for players to keep track of their supported add-
 This list is continuously in flux, please [reach out to me through Curse](http://www.curse.com/private-messages/send?recipient=chronosis) if your add-on is missing from this list.
 
 * [ForgeUI](http://www.curse.com/ws-addons/wildstar/227047-forgeui) 
-* [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
 * [Builder](http://www.curse.com/ws-addons/wildstar/229183-builder) _(pending author update)_
+* [Kurona Bags](http://www.curse.com/ws-addons/wildstar/226216-kuronabags) _(pending author update)_
+* [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
 * [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
 * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
 * [GuildAutoGreeter](http://www.curse.com/ws-addons/wildstar/223419-guildautogreeter)
