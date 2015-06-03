@@ -26,13 +26,17 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
   * [BuffUptime](http://www.curse.com/ws-addons/wildstar/224170-buffuptime)
   * [OhmnaHelper](http://www.curse.com/ws-addons/wildstar/225101-ohmnahelper)
 * VimSh's Addons _(pending author updates)_
+  * [Vortex Meter](http://www.curse.com/ws-addons/wildstar/228503-vortex-meter)
+  * [reStrat](https://github.com/Narthorn/reStrat)
   * [Contractor](http://www.curse.com/ws-addons/wildstar/231025-contractor)
   * [Item Finder](http://www.curse.com/ws-addons/wildstar/228438-itemfinder)
-  * [Vortex Meter](http://www.curse.com/ws-addons/wildstar/228503-vortex-meter)
   * [Speed](http://www.curse.com/ws-addons/wildstar/228657-speed)
-* [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
-* [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
-* [GuildAutoGreeter](http://www.curse.com/ws-addons/wildstar/223419-guildautogreeter)
+* My Addons
+  * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
+  * [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
+  * [FasterLootPlus](https://github.com/chronosis/FasterLootPlus)
+  * [GuildAutoGreeter](http://www.curse.com/ws-addons/wildstar/223419-guildautogreeter)
+* [Gear](http://www.curse.com/ws-addons/wildstar/227981-gear)
 
 If you find your favorite add-on isn't support, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion. Make sure to let'em know that adding support for OneVersion is easy!
 
