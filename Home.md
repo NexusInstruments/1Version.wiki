@@ -25,7 +25,7 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
   * [KuronaPets](http://www.curse.com/ws-addons/wildstar/230882-kuronapets)
   * [BuffUptime](http://www.curse.com/ws-addons/wildstar/224170-buffuptime)
   * [OhmnaHelper](http://www.curse.com/ws-addons/wildstar/225101-ohmnahelper)
-* VimSh's Addons _(Pending author updates)_
+* VimSh's Addons _(pending author updates)_
   * [Contractor](http://www.curse.com/ws-addons/wildstar/231025-contractor)
   * [Item Finder](http://www.curse.com/ws-addons/wildstar/228438-itemfinder)
   * [Vortex Meter](http://www.curse.com/ws-addons/wildstar/228503-vortex-meter)
