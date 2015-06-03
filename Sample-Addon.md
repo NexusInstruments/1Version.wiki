@@ -1,6 +1,6 @@
 This is a fully functioning sample add-on which can be used as a base for other add-ons. Search for **_"OneVersion_ReportAddonInfo"_** to see how to invoke the event for OneVersion.
 
-This uses the [SimpleUtils](https://github.com/chronosis/SimpleUtils) library.  This is available for download from [https://github.com/NexusInstruments/WSAddonTemplate]
+This uses the [SimpleUtils](https://github.com/chronosis/SimpleUtils) library.  This is available for download at https://github.com/NexusInstruments/WSAddonTemplate
 
 ## toc.xml
 ```xml
