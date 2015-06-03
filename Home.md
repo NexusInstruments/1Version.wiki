@@ -16,9 +16,20 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
 
 * [ForgeUI](http://www.curse.com/ws-addons/wildstar/227047-forgeui) 
 * [Builder](http://www.curse.com/ws-addons/wildstar/229183-builder)
-* [Kurona Bags](http://www.curse.com/ws-addons/wildstar/226216-kuronabags) _(pending author update)_
+* [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore) _(pending author update)_
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
-* [RaidCore](http://www.curse.com/ws-addons/wildstar/227908-raidcore) _(pending author update)_
+* Kurona's Addons _(pending author update)_
+** [KuronaBags](http://www.curse.com/ws-addons/wildstar/226216-kuronabags)
+** [KuronaFrames](http://www.curse.com/ws-addons/wildstar/224327-kuronaframes)
+** [KuronaLoot](http://www.curse.com/ws-addons/wildstar/230583-kuronaloot)
+** [KuronaPets](http://www.curse.com/ws-addons/wildstar/230882-kuronapets)
+** [BuffUptime](http://www.curse.com/ws-addons/wildstar/224170-buffuptime)
+** [OhmnaHelper](http://www.curse.com/ws-addons/wildstar/225101-ohmnahelper)
+* VimSh's Addons _(Pending author updates)_
+** [Contractor](http://www.curse.com/ws-addons/wildstar/231025-contractor)
+** [Item Finder](http://www.curse.com/ws-addons/wildstar/228438-itemfinder)
+** [Vortex Meter](http://www.curse.com/ws-addons/wildstar/228503-vortex-meter)
+** [Speed](http://www.curse.com/ws-addons/wildstar/228657-speed)
 * [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
 * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
 * [GuildAutoGreeter](http://www.curse.com/ws-addons/wildstar/223419-guildautogreeter)
