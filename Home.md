@@ -26,13 +26,13 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
   * [KuronaPets](http://www.curse.com/ws-addons/wildstar/230882-kuronapets)
   * [BuffUptime](http://www.curse.com/ws-addons/wildstar/224170-buffuptime)
   * [OhmnaHelper](http://www.curse.com/ws-addons/wildstar/225101-ohmnahelper)
-* VimSh's Addons _(pending author updates)_
+* [VimSh](http://www.curse.com/users/VimSh/projects)'s Addons _(pending author updates)_
   * [Vortex Meter](http://www.curse.com/ws-addons/wildstar/228503-vortex-meter)
   * [reStrat](https://github.com/Narthorn/reStrat)
   * [Contractor](http://www.curse.com/ws-addons/wildstar/231025-contractor)
   * [Item Finder](http://www.curse.com/ws-addons/wildstar/228438-itemfinder)
   * [Speed](http://www.curse.com/ws-addons/wildstar/228657-speed)
-* [Drutol](http://www.curse.com/users/Drutol)'s Addons 
+* [Drutol](http://www.curse.com/users/Drutol/projects)'s Addons 
   * [RaidOps] (http://www.curse.com/ws-addons/wildstar/224405-raidops-epgp-loot-distribution-network-bidding)
   * [RaidOps MasterLoot] (http://www.curse.com/ws-addons/wildstar/226320-raidops-masterloot-improved-masterloot-addon)
   * [RaidOps MemberModule] (http://www.curse.com/ws-addons/wildstar/227076-raidops-member-module)
