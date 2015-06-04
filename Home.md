@@ -19,29 +19,36 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
 * [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore) _(pending author update)_
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
 * [OptiPlates](http://www.curse.com/ws-addons/wildstar/222318-optiplates)  _(pending author update)_
-* [Kurona](http://www.curse.com/users/KuronaSilversky/projects)'s Addons _(pending author update)_
+* [Kurona](http://www.curse.com/users/KuronaSilversky/projects)'s Add-ons _(pending author update)_
   * [KuronaBags](http://www.curse.com/ws-addons/wildstar/226216-kuronabags)
   * [KuronaFrames](http://www.curse.com/ws-addons/wildstar/224327-kuronaframes)
   * [KuronaLoot](http://www.curse.com/ws-addons/wildstar/230583-kuronaloot)
   * [KuronaPets](http://www.curse.com/ws-addons/wildstar/230882-kuronapets)
   * [BuffUptime](http://www.curse.com/ws-addons/wildstar/224170-buffuptime)
   * [OhmnaHelper](http://www.curse.com/ws-addons/wildstar/225101-ohmnahelper)
-* [VimSh](http://www.curse.com/users/VimSh/projects)'s Addons _(pending author updates)_
+* [VimSh](http://www.curse.com/users/VimSh/projects)'s Add-ons _(pending author updates)_
   * [Vortex Meter](http://www.curse.com/ws-addons/wildstar/228503-vortex-meter)
   * [reStrat](https://github.com/Narthorn/reStrat)
   * [Contractor](http://www.curse.com/ws-addons/wildstar/231025-contractor)
   * [Item Finder](http://www.curse.com/ws-addons/wildstar/228438-itemfinder)
   * [Speed](http://www.curse.com/ws-addons/wildstar/228657-speed)
-* [Drutol](http://www.curse.com/users/Drutol/projects)'s Addons 
+* [Drutol](http://www.curse.com/users/Drutol/projects)'s Add-ons 
   * [RaidOps] (http://www.curse.com/ws-addons/wildstar/224405-raidops-epgp-loot-distribution-network-bidding)
   * [RaidOps MasterLoot] (http://www.curse.com/ws-addons/wildstar/226320-raidops-masterloot-improved-masterloot-addon)
   * [RaidOps MemberModule] (http://www.curse.com/ws-addons/wildstar/227076-raidops-member-module)
+* [Porten](http://www.curse.com/users/porten/projects)'s Add-ons
+  * [BuffFilter](http://www.curse.com/ws-addons/wildstar/221865-bufffilter)
+  * [PurchaseConfirmation](http://www.curse.com/ws-addons/wildstar/220154-purchaseconfirmation)
+  * [CostumeNames](http://www.curse.com/ws-addons/wildstar/222723-costumenames)
+  * [MailAutoText](http://www.curse.com/ws-addons/wildstar/221379-mailautotext)
+  * [GuildBankTools](http://www.curse.com/ws-addons/wildstar/229979-guildbanktools)
 * My Addons
   * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
   * [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
   * [FasterLootPlus](https://github.com/chronosis/FasterLootPlus)
   * [GuildAutoGreeter](http://www.curse.com/ws-addons/wildstar/223419-guildautogreeter)
 * [Gear](http://www.curse.com/ws-addons/wildstar/227981-gear)
+* And more...
 
 If you find your favorite add-on isn't support, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion. Make sure to let'em know that adding support for OneVersion is easy!
 
