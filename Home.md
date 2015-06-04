@@ -19,6 +19,7 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
 * [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore) _(pending author update)_
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
 * [OptiPlates](http://www.curse.com/ws-addons/wildstar/222318-optiplates)  _(pending author update)_
+* [Gear](http://www.curse.com/ws-addons/wildstar/227981-gear)
 * [Kurona](http://www.curse.com/users/KuronaSilversky/projects)'s Add-ons _(pending author update)_
   * [KuronaBags](http://www.curse.com/ws-addons/wildstar/226216-kuronabags)
   * [KuronaFrames](http://www.curse.com/ws-addons/wildstar/224327-kuronaframes)
@@ -47,7 +48,6 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
   * [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
   * [FasterLootPlus](https://github.com/chronosis/FasterLootPlus)
   * [GuildAutoGreeter](http://www.curse.com/ws-addons/wildstar/223419-guildautogreeter)
-* [Gear](http://www.curse.com/ws-addons/wildstar/227981-gear)
 * And more...
 
 If you find your favorite add-on isn't support, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion. Make sure to let'em know that adding support for OneVersion is easy!
