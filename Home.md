@@ -32,7 +32,7 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
   * [Contractor](http://www.curse.com/ws-addons/wildstar/231025-contractor)
   * [Item Finder](http://www.curse.com/ws-addons/wildstar/228438-itemfinder)
   * [Speed](http://www.curse.com/ws-addons/wildstar/228657-speed)
-* [Drutol]'s Addons 
+* [Drutol](http://www.curse.com/users/Drutol)'s Addons 
   * [RaidOps] (http://www.curse.com/ws-addons/wildstar/224405-raidops-epgp-loot-distribution-network-bidding)
   * [RaidOps MasterLoot] (http://www.curse.com/ws-addons/wildstar/226320-raidops-masterloot-improved-masterloot-addon)
   * [RaidOps MemberModule] (http://www.curse.com/ws-addons/wildstar/227076-raidops-member-module)
