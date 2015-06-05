@@ -1,6 +1,6 @@
 # What is [OneVersion](http://www.curse.com/ws-addons/wildstar/231062-oneversion)?
 
-This add-on provides in-game alerts when a group member (who is also running OneVersion) has a newer version of a supported add-on than you. An on-screen alert appears which indicates that one of your add-on is out-of-date. 
+OneVersion provides in-game alerts when a group member (who is also running OneVersion) has a newer version of a supported add-on that you are both running. When this occurs an on-screen alert appears to indicate that one of your add-ons is out-of-date.
 
 ## Why would I use this when I have the Curse Client?
    1. Many players don't leave the Curse Client open or regularly check for updates, by running this add-on you are helping those users keep their add-ons up to date.  This is especially true because many players don't like to leave the Curse Client running.  
