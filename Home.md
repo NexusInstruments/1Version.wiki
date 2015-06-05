@@ -3,11 +3,10 @@
 This add-on provides in-game alerts when a group member (who is also running OneVersion) has a newer version of a supported add-on than you. An on-screen alert appears which indicates that one of your add-on is out-of-date. 
 
 ## Why would I use this when I have the Curse Client?
-Three main reasons:
    1. Many players don't leave the Curse Client open or regularly check for updates, by running this add-on you are helping those users keep their add-ons up to date.  This is especially true because many players don't like to leave the Curse Client running.  
-   2. It only works when more than one person in a group is using it and by running it you are gaining as much benefit from this add-on as other members of your group. It only works if we can get more people using it!
-   3. It provides a clean way for players to keep track of their supported add-on versions and gives you the ability to quickly check which version of a supported add-on you are running. 
-   4. It's passive and lightweight, meaning it shouldn't impact your overall loading or in-game performance.
+   2. It's passive and lightweight, meaning it shouldn't impact your overall loading or in-game performance.
+   3. It provides a quick and clean way for you to keep track of which version of a supported add-on you are running.
+   4. It works best when more than one person in a group is using it and the more people who use it, the more everyone benefits.
 
 ## What Add-Ons are supported?
 This list is continuously in flux, please [reach out to me through Curse](http://www.curse.com/private-messages/send?recipient=chronosis) if your add-on is missing from this list.
@@ -54,11 +53,10 @@ If you find your favorite add-on isn't support, you can contact your favorite ad
 ## For Add-on Authors
 You might be asking yourself, "Why add support for OneVersion?" Here are a few reasons:
 
-First, adding support is simple and straight-forward.
-
-Second, it removes you, the add-on author, from needing to add and maintain this sort of functionality in your add-on. 
-
-Last, it encourages you users to keep your add-on up-to-date. 
+1. Adding support is simple and straight-forward. The process of adding support has been designed to be as painless as possible for add-on authors.
+2. It removes you, the add-on author, from needing to add and maintain this sort of functionality in your add-on.  Even if you already have similar functionality in your add-on, the notifications that OneVersion provides to the user are unobtrusive, useful, and unique among Add-ons.
+3. It helps to encourage your users to keep your add-ons up-to-date. 
+4. It's been rigorously tested by some of the best add-on developers to ensure that the product is mature. It is continuously developed on to ensure that any issues are found and corrected quickly.
 
 ## Adding Support to your Add-on
 Adding OneVersion support to your [[add-on|Sample Addon]] is very simple.  Just follow these simple steps:
