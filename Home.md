@@ -1,4 +1,4 @@
-# What is OneVersion?
+# What is [OneVersion](http://www.curse.com/ws-addons/wildstar/231062-oneversion)?
 
 This add-on provides in-game alerts when a group member (who is also running OneVersion) has a newer version of a supported add-on than you. An on-screen alert appears which indicates that one of your add-on is out-of-date. 
 
@@ -44,6 +44,7 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
   * [MailAutoText](http://www.curse.com/ws-addons/wildstar/221379-mailautotext)
   * [GuildBankTools](http://www.curse.com/ws-addons/wildstar/229979-guildbanktools)
 * My Addons
+  * [OneVersion](http://www.curse.com/ws-addons/wildstar/231062-oneversion) -- Yes, it tracks itself!
   * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
   * [Magic Markers](http://www.curse.com/ws-addons/wildstar/230724-magicmarkers)
   * [FasterLootPlus](https://github.com/chronosis/FasterLootPlus)
