@@ -4,12 +4,10 @@ This add-on provides in-game alerts when a group member (who is also running One
 
 ## Why would I use this when I have the Curse Client?
 Three main reasons:
-
-First, many players don't leave the Curse Client open or regularly check for updates, by running this add-on you are helping those users keep their add-ons up to date.  This is especially true because many players don't like to leave the Curse Client running.  
-
-Second, it only works when more than one person in a group is using it.  You are gaining as much benefit from this add-on as other members of your group.
-
-Third, it provides a clean way for players to keep track of their supported add-on versions. With this you can quickly check which version of a supported add-on you are running. 
+   1. Many players don't leave the Curse Client open or regularly check for updates, by running this add-on you are helping those users keep their add-ons up to date.  This is especially true because many players don't like to leave the Curse Client running.  
+   2. It only works when more than one person in a group is using it and by running it you are gaining as much benefit from this add-on as other members of your group. It only works if we can get more people using it!
+   3. It provides a clean way for players to keep track of their supported add-on versions and gives you the ability to quickly check which version of a supported add-on you are running. 
+   4. It's passive and lightweight, meaning it shouldn't impact your overall loading or in-game performance.
 
 ## What Add-Ons are supported?
 This list is continuously in flux, please [reach out to me through Curse](http://www.curse.com/private-messages/send?recipient=chronosis) if your add-on is missing from this list.
