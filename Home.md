@@ -80,6 +80,6 @@ OneVersion also supports reporting with version suffixes (i.e. 1.0.0a) and libra
 
 That's it! Your add-on now supports OneVersion.  If you do decide to add support for OneVersion, please send me a PM so I can add you to the growing list of supported add-ons.  A link back to OneVersion from your own add-on would be appreciated too!
 
-### Special Thanks!
+## Special Thanks!
 A big shout out to [VimSh](http://www.curse.com/users/VimSh), [KuronaSilversky](http://www.curse.com/users/KuronaSilversky), 
 [Immemor321](http://www.curse.com/users/Immemor321), [KamiNuvini](http://www.curse.com/users/KamiNuvini), [WintyBadass](http://www.curse.com/users/WintyBadass), [YellowKiwi](http://www.curse.com/users/YellowKiwi), [perterter](http://www.curse.com/users/perterter), [Baerdurid](http://www.curse.com/users/Baerdurid) and other add-on authors for taking the time to support and help me work through they myriad of bugs with OneVersion. Thank you so much for your assistance and support, since this add-on was made possible by you!
