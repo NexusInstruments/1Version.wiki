@@ -16,6 +16,7 @@ IsLibrary | No       | Boolean | Is this a library? (true/false) Default value i
 Completed Version numbers are constructed from the individual parts in the form: **Major.Minor.Patch(Suffix)** So, if you provide the values Major=1, Minor=2, Patch=3, Suffix=4; then the resulting version will be "1.2.3d"
 
 > **Note**
+>
 > If either the name or major version numbers are nil, then OneVersion ignores the request and does nothing with the event.
 > If the `Minor`, `Patch`, or `Suffix` are nil, then they are defaulted to 0 instead. If `IsLibrary` is nil, then it is defaulted to false.
 >  
