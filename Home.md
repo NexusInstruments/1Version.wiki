@@ -11,7 +11,7 @@ OneVersion provides in-game alerts when a group member (who is also running OneV
    4. It works best when more than one person in a group is using it and the more people who use it, the more everyone benefits.
 
 ## What Add-Ons are supported?
-This list is continuously in flux, please [reach out to me through Curse](http://www.curse.com/private-messages/send?recipient=chronosis) if your add-on is missing from this list.
+This list is continuously in flux. Please [reach out to me through Curse](http://www.curse.com/private-messages/send?recipient=chronosis) if your add-on is missing from this list.
 
 ### Currently Supported
 * [ForgeUI](http://www.curse.com/ws-addons/wildstar/227047-forgeui) 
