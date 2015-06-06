@@ -43,7 +43,7 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
 * And more...
 
 ### Committed Support 
-These are add-ons where the author has committed to supporting OneVersion in a future update of their addon
+These are add-ons where the author has committed to supporting OneVersion in a future update of their add-ons
 * [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore)
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster)
 * [OptiPlates](http://www.curse.com/ws-addons/wildstar/222318-optiplates)
