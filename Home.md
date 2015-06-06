@@ -42,10 +42,10 @@ This list is continuously in flux, please [reach out to me through Curse](http:/
 
 ### Committed Support 
 These are add-ons where the author has committed to supporting OneVersion in a future update.
-* [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore) _(pending author update)_
-* [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster) _(pending author update)_
-* [OptiPlates](http://www.curse.com/ws-addons/wildstar/222318-optiplates)  _(pending author update)_
-* [VimSh](http://www.curse.com/users/VimSh/projects)'s Add-ons _(pending author updates)_
+* [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore)
+* [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster)
+* [OptiPlates](http://www.curse.com/ws-addons/wildstar/222318-optiplates)
+* [VimSh](http://www.curse.com/users/VimSh/projects)'s Add-ons
   * [Vortex Meter](http://www.curse.com/ws-addons/wildstar/228503-vortex-meter)
   * [reStrat](https://github.com/Narthorn/reStrat)
   * [Contractor](http://www.curse.com/ws-addons/wildstar/231025-contractor)
