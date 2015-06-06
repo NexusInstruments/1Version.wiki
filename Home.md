@@ -1,4 +1,4 @@
-> **Update 6 June 2015**: All in-game group based comm channel functionality is currently disabled by Carbine.  This affects all add-ons which rely on comm channels to communicate between players. Unfortunately, this is impacting the add-on version sharing between group members and causes a large portion of this functionality to not work.
+> **Update 6 June 2015**: All in-game group based comm channel functionality is currently disabled by Carbine.  This affects all add-ons which rely on comm channels to communicate between players. Unfortunately, this is impacting the add-on version sharing between group members and causes a large portion of this functionality to not work.  Waiting on Carbine to re-enable comm channels
 
 # What is [OneVersion](http://www.curse.com/ws-addons/wildstar/231062-oneversion)?
 
