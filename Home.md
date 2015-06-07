@@ -15,6 +15,7 @@ This list is continuously in flux. Please [reach out to me through Curse](http:/
 
 ### Currently Supported
 * [ForgeUI](http://www.curse.com/ws-addons/wildstar/227047-forgeui) 
+* [OptiPlates](http://www.curse.com/ws-addons/wildstar/222318-optiplates)
 * [Builder](http://www.curse.com/ws-addons/wildstar/229183-builder)
 * [Gear](http://www.curse.com/ws-addons/wildstar/227981-gear)
 * [Kurona](http://www.curse.com/users/KuronaSilversky/projects)'s Add-ons 
@@ -46,7 +47,6 @@ This list is continuously in flux. Please [reach out to me through Curse](http:/
 These are add-ons where the author has committed to supporting OneVersion in a future update of their add-ons
 * [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore)
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster)
-* [OptiPlates](http://www.curse.com/ws-addons/wildstar/222318-optiplates)
 * [VimSh](http://www.curse.com/users/VimSh/projects)'s Add-ons
   * [Vortex Meter](http://www.curse.com/ws-addons/wildstar/228503-vortex-meter)
   * [reStrat](https://github.com/Narthorn/reStrat)
