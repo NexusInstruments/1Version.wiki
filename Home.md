@@ -1,5 +1,3 @@
-> **Update 6 June 2015**: All in-game group based comm channel functionality is currently disabled by Carbine.  This affects all add-ons which rely on comm channels to communicate between players. Unfortunately, this is impacting the add-on version sharing between group members and causes a large portion of this functionality to not work.  Waiting on Carbine to re-enable comm channels
-
 # What is [OneVersion](http://www.curse.com/ws-addons/wildstar/231062-oneversion)?
 
 OneVersion provides in-game alerts when a group member (who is also running OneVersion) has a newer version of a supported add-on that you are both running. When this occurs an on-screen alert appears to indicate that one of your add-ons is out-of-date.
