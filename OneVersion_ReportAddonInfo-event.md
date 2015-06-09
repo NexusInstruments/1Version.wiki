@@ -16,9 +16,7 @@ IsLibrary | No       | Boolean | Is this a library? (true/false) Default value i
 Completed Version numbers are constructed from the individual parts in the form: **Major.Minor.Patch(Suffix)** So, if you provide the values Major=1, Minor=2, Patch=3, Suffix=4; then the resulting version will be "1.2.3d"
 
 > **Note**: If either the `AddonName` or `Major` version numbers are nil, then OneVersion ignores the request and does nothing with the event.
-> If the `Minor`, `Patch`, or `Suffix` are nil, then they are defaulted to 0 instead. If `IsLibrary` is nil, then it is defaulted to false.
->  
-> Currently, OneVersion expects that values of the correct type are passed, and will convert numeric strings, but there is still a gap there I need to close up so it doesn't error out if it gets bad data.  I've already got a fix planned for the next version will close up the gap for passing the wrong type of value through the event, by attempting to convert the values to the appropriate type first and then using the default if they can not be understood -- for example, if a table was passed into the event where a number was expected. 
+> If the `Minor`, `Patch`, or `Suffix` are nil, then they are defaulted to 0 instead. If `IsLibrary` is nil, then it is defaulted to false. OneVersion will attempt to convert these values to the correct type. If they can not be converted then the default values will be used.
 
 A [[Sample Addon]] is available to see how this is done.
 
