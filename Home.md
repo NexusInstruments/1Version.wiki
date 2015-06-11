@@ -1,6 +1,6 @@
 # What is [OneVersion](http://www.curse.com/ws-addons/wildstar/231062-oneversion)? 
 
-![](http://i.imgur.com/BcXum7X.png) provides in-game alerts when a group member (who is also running OneVersion) has a newer version of a supported add-on that you are both running. When this occurs, an on-screen alert appears to indicate that one of your add-ons is out-of-date.
+![OneVersion](http://i.imgur.com/BcXum7X.png) provides in-game alerts when a group member (who is also running OneVersion) has a newer version of a supported add-on that you are both running. When this occurs, an on-screen alert appears to indicate that one of your add-ons is out-of-date.
 
 ![OneVersionExample](http://i.imgur.com/YMBpLne.png)
 
