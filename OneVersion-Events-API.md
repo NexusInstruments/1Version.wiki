@@ -2,4 +2,4 @@ OneVersion supplies the following Events
 
 Event | Type | Description
 ----- | ---- | -----------
-[[OneVersion_ReportAddonInfo-event|L]] | Outbound | Reports information about an add-on to OneVersion.
+[[OneVersion_ReportAddonInfo|OneVersion_ReportAddonInfo-event]] | Outbound | Reports information about an add-on to OneVersion.
