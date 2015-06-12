@@ -51,28 +51,6 @@ These are add-ons where the author has committed to supporting OneVersion in a f
 
 If you find your favorite add-on isn't support, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion. Make sure to let'em know that adding support for OneVersion is easy!
 
-## Adding Support to your Add-on
-Adding OneVersion support to your [[add-on|Sample Addon]] is very simple.  Just follow these simple steps:
-
-1. Add code to you add-on which tracks a major, minor, and patch level version numbers.
-
-    ```lua
-      local Major, Minor, Patch, Suffix = 1, 0, 0, 0
-      local YOURADDON_CURRENT_VERSION = string.format("%d.%d.%d", Major, Minor, Patch)
-    ```
-
-2. In the code that loads your add-on, fire the generic _[[OneVersion_ReportAddonInfo event]]_, like so:
-
-    ```lua
-      Event_FireGenericEvent("OneVersion_ReportAddonInfo", "YourAddonName", Major, Minor, Patch)
-    ```
-
-Typically this event is fired at the end of the _`OnDocLoaded`_  or _`OnInterfaceMenuListHasLoaded`_ events.
-
-OneVersion also supports reporting with version suffixes (i.e. 1.0.0a) and libraries.  Check out [[Using Version Suffixes|OneVersion_ReportAddonInfo-event#using-version-suffixes]] for more information reporting version suffixes and [[Reporting Library Versions|OneVersion_ReportAddonInfo-event#reporting-library-versions]] for advanced information.
-
-That's it! Your add-on now supports OneVersion.  If you do decide to add support for OneVersion, please send me a PM so I can add you to the growing list of supported add-ons.  A link back to OneVersion from your own add-on would be appreciated too!
-
 ## Special Thanks!
 A big shout out to [VimSh](http://www.curse.com/users/VimSh), [KuronaSilversky](http://www.curse.com/users/KuronaSilversky), 
 [Immemor321](http://www.curse.com/users/Immemor321), [KamiNuvini](http://www.curse.com/users/KamiNuvini), [WintyBadass](http://www.curse.com/users/WintyBadass), [YellowKiwi](http://www.curse.com/users/YellowKiwi), [perterter](http://www.curse.com/users/perterter), [Baerdurid](http://www.curse.com/users/Baerdurid) and other add-on authors for taking the time to support and help me work through they myriad of bugs with OneVersion. Thank you so much for your assistance and support, since this add-on was made possible by you!  Thanks also to my guildmates at [&lt;ForScience&gt;](http://forscienceguild.org) for allowing me to use them as my unsuspecting guinea pigs.
