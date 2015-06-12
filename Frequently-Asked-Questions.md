@@ -4,8 +4,7 @@
    3. It provides a quick and clean way for you to keep track of which version of a supported add-on you are running.
    4. It works best when more than one person in a group is using it and the more people who use it, the more everyone benefits.
 
-## For Add-on Authors
-You might be asking yourself, "Why add support for OneVersion?" Here are a few reasons:
+## Why add support for OneVersion?
 
    1. Adding support is simple and straight-forward. The process of adding support has been designed to be as painless as possible for add-on authors.
    2. It removes you, the add-on author, from needing to add and maintain this sort of functionality in your add-on.  Even if you already have similar functionality in your add-on, the notifications that OneVersion provides to the user are unobtrusive, useful, and unique among Add-ons.
