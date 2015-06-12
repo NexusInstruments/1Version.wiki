@@ -51,14 +51,6 @@ These are add-ons where the author has committed to supporting OneVersion in a f
 
 If you find your favorite add-on isn't support, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion. Make sure to let'em know that adding support for OneVersion is easy!
 
-## For Add-on Authors
-You might be asking yourself, "Why add support for OneVersion?" Here are a few reasons:
-
-1. Adding support is simple and straight-forward. The process of adding support has been designed to be as painless as possible for add-on authors.
-2. It removes you, the add-on author, from needing to add and maintain this sort of functionality in your add-on.  Even if you already have similar functionality in your add-on, the notifications that OneVersion provides to the user are unobtrusive, useful, and unique among Add-ons.
-3. It helps to encourage your users to keep your add-ons up-to-date. 
-4. It's been rigorously tested by some of the best add-on developers to ensure that the product is mature. It is continuously developed on to ensure that any issues are found and corrected quickly.
-
 ## Adding Support to your Add-on
 Adding OneVersion support to your [[add-on|Sample Addon]] is very simple.  Just follow these simple steps:
 
