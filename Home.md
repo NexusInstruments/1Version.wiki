@@ -49,7 +49,7 @@ These are add-ons where the author has committed to supporting OneVersion in a f
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster)
 
 
-If you find your favorite add-on isn't support, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion. Make sure to let'em know that adding support for OneVersion is easy!
+If you find your favorite add-on isn't supported, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion. Make sure to let'em know that adding support for OneVersion is easy!
 
 ## Special Thanks!
 A big shout out to [VimSh](http://www.curse.com/users/VimSh), [KuronaSilversky](http://www.curse.com/users/KuronaSilversky), 
