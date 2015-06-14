@@ -2,6 +2,7 @@ Below is a list of quality of life features planned for the future of OneVersion
 
 * [OneVersionLib](https://github.com/NexusInstruments/1Version/issues/5) -- A separate loaded library that authors can use to provide easier OneVersion support and version behavior
 * [Load event handler](https://github.com/NexusInstruments/1Version/issues/3) -- Create a Generic event to announce OneVersion has loaded because there is a rare, but known, race-condition that can occur when another add-on loads before OneVersion does, where the add-on will not show up in OneVersion (this will only occur if the folder that the add-on uses starts alphabetically before "1V")
+* [Localization](https://github.com/NexusInstruments/1Version/issues/7) -- Localize text components of the add-on
 
 
 
