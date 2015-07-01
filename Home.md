@@ -35,6 +35,10 @@ This list is continuously in flux. Please [reach out to me through Curse](http:/
   * [CostumeNames](http://www.curse.com/ws-addons/wildstar/222723-costumenames)
   * [MailAutoText](http://www.curse.com/ws-addons/wildstar/221379-mailautotext)
   * [GuildBankTools](http://www.curse.com/ws-addons/wildstar/229979-guildbanktools)
+* [chuckySTAR](http://www.curse.com/users/chuckySTAR/projects)'s Add-ons
+  * [Vince Builds](http://www.curse.com/ws-addons/wildstar/225512-vince-builds)
+  * [Vince Raid Frames](http://www.curse.com/ws-addons/wildstar/224090-vince-raid-frames)
+* [Wildstar Roleplaying Housing Directory](http://www.curse.com/ws-addons/wildstar/232031-wildstar-roleplaying-housing-directory)
 * My Addons
   * [OneVersion](http://www.curse.com/ws-addons/wildstar/231062-oneversion) -- Yes, it tracks itself!
   * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
