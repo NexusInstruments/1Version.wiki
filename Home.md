@@ -8,6 +8,7 @@
 This list is continuously in flux. Please [reach out to me through Curse](http://www.curse.com/private-messages/send?recipient=chronosis) if your add-on is missing from this list.
 
 ### Currently Supported
+* [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore)
 * [ForgeUI](http://www.curse.com/ws-addons/wildstar/227047-forgeui) 
 * [OptiPlates](http://www.curse.com/ws-addons/wildstar/222318-optiplates)
 * [Builder](http://www.curse.com/ws-addons/wildstar/229183-builder)
@@ -49,9 +50,7 @@ This list is continuously in flux. Please [reach out to me through Curse](http:/
 
 ### Committed Support 
 These are add-ons where the author has committed to supporting OneVersion in a future update of their add-ons
-* [Raid Core](http://www.curse.com/ws-addons/wildstar/227908-raidcore)
 * [Rune Master](http://www.curse.com/ws-addons/wildstar/222521-runemaster)
-
 
 If you find your favorite add-on isn't supported, you can contact your favorite add-on author(s) through Curse and ask them to add support for OneVersion. Make sure to let'em know that adding support for OneVersion is easy!
 
