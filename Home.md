@@ -41,6 +41,7 @@ This list is continuously in flux. Please [reach out to me through Curse](http:/
   * [Vince Raid Frames](http://www.curse.com/ws-addons/wildstar/224090-vince-raid-frames)
 * [Wildstar Roleplaying Housing Directory](http://www.curse.com/ws-addons/wildstar/232031-wildstar-roleplaying-housing-directory)
 * [Compact XP Bar](http://www.curse.com/ws-addons/wildstar/221441-compactxpbar)
+* [Killroy](http://www.curse.com/ws-addons/wildstar/220130-scchatlog)
 * My Addons
   * [OneVersion](http://www.curse.com/ws-addons/wildstar/231062-oneversion) -- Yes, it tracks itself!
   * [FSLootTracker](http://www.curse.com/ws-addons/wildstar/222396-fsloottracker)
